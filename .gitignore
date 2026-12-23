@@ -1,0 +1,13 @@
+# donnees et modeles volumineux
+data/
+*.csv
+*.joblib
+
+# jupyter et python
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+
+# systeme
+.DS_Store
+Thumbs.db
